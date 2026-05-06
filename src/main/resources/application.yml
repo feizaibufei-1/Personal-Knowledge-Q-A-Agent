@@ -1,0 +1,27 @@
+server:
+  port: 8080
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+# 智谱AI配置
+zhipu:
+  api-key: 7627b702769544d1b3d7746dd6857bb4.Oh1zLAqktBdcuEk4
+  base-url: https://open.bigmodel.cn/api/paas/v4
+  model: glm-5.1
+  embedding-model: embedding-3
+
+# Chroma配置
+chroma:
+  host: localhost
+  port: 8000
+  collection-name: knowledge-base
+
+# 文档处理配置
+document:
+  chunk-size: 500
+  chunk-overlap: 50
+  upload-dir: D:/idea/Personal-Knowledge-Agent/uploads
